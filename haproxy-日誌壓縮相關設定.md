@@ -1,5 +1,29 @@
 # HAProxy Logrotate 設定與說明
 
+## 如何查看設定檔
+```bash
+sudo cat /etc/logrotate.d/haproxy
+```
+*此為haproxy服務建立時 自動建立的
+
+## 如何查看執行時間
+```bash
+systemctl status logrotate.timer 
+```
+補充說明:/etc/logrotate.d/haproxy 這個檔案是haproxy建立後自動添加的
+
+觸發時間到之後logrotate會執行/etc/logrotate.d 路徑 底下的檔案進行日誌處理
+
+如果不確定 可以查看設定
+```bash
+/etc/logrotate.conf
+```
+裡面會看到
+include /etc/logrotate.d
+這行設定會讓 logrotate 讀取 /etc/logrotate.d/ 目錄下的所有配置檔
+
+而logrotate是linux內建的功能不需要額外安裝
+
 ## 設定檔內容
 ```bash
 /var/log/haproxy.log {
