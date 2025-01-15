@@ -25,9 +25,20 @@ haproxy -v
 cat /etc/haproxy/haproxy.cfg
 ```
 
+### 4. 建立haproxy日誌檔案
+
+```bash
+# 建立log寫入檔案
+sudo touch /var/log/haproxy.log
+sudo chown syslog:adm /var/log/haproxy.log
+sudo chmod 640 /var/log/haproxy.log
+
+# 重啟log服務
+sudo systemctl restart rsyslog
+```
 ## 基本設定
 
-### 4. 基礎設定範例
+### 5. 基礎設定範例
 ```bash
 frontend http_front
     bind 0.0.0.0:80
@@ -71,6 +82,7 @@ sudo systemctl status haproxy
 # 設置開機自啟
 sudo systemctl enable haproxy
 ```
+
 
 ## 進階設定
 
