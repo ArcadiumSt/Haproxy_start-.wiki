@@ -188,5 +188,4 @@ frontend https_front
 ```
 
 ## 參考資源
-- [HAProxy 官方文檔](http://www.haproxy.org/#docs)
-- [HAProxy 配置手冊](http://cbonte.github.io/haproxy-dconv/)
+- [HAProxy 部屬參考文件](https://www.cnblogs.com/wangyuanguang/p/15095058.html)
