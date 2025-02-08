@@ -211,6 +211,8 @@ ipv4:
 $ sudo echo net.ipv4.ip_nonlocal_bind=1 >> /etc/sysctl.conf
 ipv6:
 $ sudo echo net.ipv6.ip_nonlocal_bind=1 >> /etc/sysctl.conf
+
+#sudo sysctl -p生效語法
 ```
 ## 參考資源
 - [HAProxy 部屬參考文件](https://www.cnblogs.com/wangyuanguang/p/15095058.html)
